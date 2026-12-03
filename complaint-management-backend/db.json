@@ -1,0 +1,98 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "teja",
+      "email": "teja@gmail.com",
+      "password": "admin123"
+    },
+    {
+      "name": "Manoj",
+      "email": "manojkudupudi143@gmail.com",
+      "password": "asdf",
+      "id": 2
+    }
+  ],
+  "complaints": [
+    {
+      "id": 1,
+      "title": "Internet Not Working",
+      "department": "Technical Support",
+      "category": "Technical",
+      "priority": "High",
+      "image": "https://assets-eu-01.kc-usercontent.com/77bbf83a-1306-0152-fea5-3b5eaf937634/0ebab44e-7808-4cc3-8cb9-09eb524fb8e3/network-issues.jpg",
+      "description": "Broadband connection has been down for three days despite multiple reminders.",
+      "dateFiled": "01 Dec 2026",
+      "resolutionTime": "2-3 Days",
+      "status": "Open",
+      "assignedTo": "Network Team",
+      "complaintType": "Service Outage",
+      "contact": "1800-123-456",
+      "actionsTaken": [
+        "Complaint Registered",
+        "Ticket Escalated",
+        "Technician Assigned"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Wrong Amount Billed",
+      "department": "Billing",
+      "category": "Billing",
+      "priority": "Medium",
+      "image": "https://rotbilling.com/wp-content/uploads/2025/01/Guidelines-Developed-to-Prevent-Incorrect-Billing-1.jpg",
+      "description": "Monthly bill shows extra charges that were not part of the plan.",
+      "dateFiled": "28 Nov 2026",
+      "resolutionTime": "3-5 Days",
+      "status": "In Progress",
+      "assignedTo": "Billing Team",
+      "complaintType": "Overcharge",
+      "contact": "1800-123-457",
+      "actionsTaken": [
+        "Complaint Registered",
+        "Invoice Reviewed",
+        "Refund Initiated"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Damaged Product Received",
+      "department": "Customer Care",
+      "category": "Product",
+      "priority": "Low",
+      "image": "https://files.cpscentral.com/2026/11/does-accidental-damage-protection-cover-a-macbook-screen-cra-1024x683.png",
+      "description": "The product arrived with a broken seal and visible damage on the box.",
+      "dateFiled": "25 Nov 2026",
+      "resolutionTime": "5-7 Days",
+      "status": "Resolved",
+      "assignedTo": "Logistics Team",
+      "complaintType": "Damaged Item",
+      "contact": "1800-123-458",
+      "actionsTaken": [
+        "Complaint Registered",
+        "Pickup Scheduled",
+        "Replacement Shipped"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Poor Service at Branch",
+      "department": "Operations",
+      "category": "Service",
+      "priority": "Medium",
+      "image": "https://erepublic.brightspotcdn.com/dims4/default/386ad8d/2147483647/strip/false/crop/4256x2394+0+176/resize/1200x675!/quality/90/?url=http%3A%2F%2Ferepublic-brightspot.s3.us-west-2.amazonaws.com%2F49%2Fc6%2Fd87300c549d68e055556759eb473%2Fcustomer-service.jpeg",
+      "description": "Staff at the branch were unhelpful and the waiting time exceeded two hours.",
+      "dateFiled": "20 Nov 2026",
+      "resolutionTime": "4-6 Days",
+      "status": "In Progress",
+      "assignedTo": "Branch Manager",
+      "complaintType": "Staff Behaviour",
+      "contact": "1800-123-459",
+      "actionsTaken": [
+        "Complaint Registered",
+        "Feedback Collected",
+        "Manager Notified"
+      ]
+    }
+  ]
+}
