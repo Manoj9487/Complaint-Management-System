@@ -1,6 +1,6 @@
 # Complaint Management System
 
-Same stack as Travel Explorer: React + Vite, React Router, Axios, Redux Toolkit, JSON Server.
+Stack Used : React + Vite, React Router, Axios, Redux Toolkit, JSON Server.
 Frontend -> Netlify, Backend -> Render.
 
 ## Run locally
@@ -18,4 +18,3 @@ Build: npm run build | Publish: dist
 Environment variable: VITE_API_URL = https://complaint-management-api.onrender.com
 (public/_redirects already fixes the React Router refresh 404)
 
-Demo login: teja@gmail.com / admin123
